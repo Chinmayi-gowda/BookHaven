@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout | Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="books.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Checkout</h1>
+	<nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+    <a href="admin-login.html">Admin</a>   <!-- ADD THIS -->
+</nav>
+
+</header>
+
+<div class="form-box">
+    <h3>Customer Information</h3>
+    <input type="text" id="custName" placeholder="Full Name" required>
+    <input type="text" id="custAddress" placeholder="Address" required>
+    <input type="email" id="custEmail" placeholder="Email" required>
+
+    <p id="checkoutTotal"></p>
+
+    <button onclick="placeOrder()">Place Order</button>
+</div>
+
+</body>
+</html>

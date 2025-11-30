@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+    <title>Books | Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LOAD BOOKS FIRST -->
+    <script src="books.js"></script>
+
+    <!-- LOAD FUNCTIONS AFTER BOOK DATA -->
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Books</h1>
+	<nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+    <a href="admin-login.html">Admin</a>   <!-- ADD THIS -->
+</nav>
+
+</header>
+
+<div class="toolbar">
+    <input type="text" id="searchBox" placeholder="Search books...">
+</div>
+
+<div id="bookList" class="container"></div>
+
+</body>
+</html>

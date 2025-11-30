@@ -1,0 +1,316 @@
+/* ---------------------------------------------------
+   GLOBAL STYLES
+---------------------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    overflow-x: hidden;
+}
+
+/* ---------------------------------------------------
+   NAVBAR + HEADER
+---------------------------------------------------- */
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;  /* ⭐ Prevents items from going off-screen */
+}
+
+header h1 {
+    font-size: 30px;
+    flex-shrink: 0;  /* ⭐ Prevents title from pushing links outside */
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;  /* ⭐ Keeps Admin link visible always */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    white-space: nowrap; /* ⭐ Prevents link breaking */
+}
+
+nav a:hover {
+    color: #00eaff;
+}
+
+/* ---------------------------------------------------
+   HERO SECTION
+---------------------------------------------------- */
+
+.hero {
+    height: 350px;
+    background: url("images/library.jpg") no-repeat center center/cover;
+    position: relative;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.55);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* ---------------------------------------------------
+   CONTENT CONTAINERS
+---------------------------------------------------- */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+    justify-content: center;
+}
+
+/* ---------------------------------------------------
+   BOOK / FAVORITE / CART CARDS
+---------------------------------------------------- */
+
+.card {
+    width: 220px;
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px #ccc;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 150px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.price {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #00aaff;
+}
+
+/* ---------------------------------------------------
+   FORM BOX (Login, Signup, Admin Login)
+---------------------------------------------------- */
+
+.form-box, .admin-login-box {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 40px auto;
+    box-shadow: 0 0 10px #888;
+}
+
+.form-box input,
+.admin-login-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.form-box button,
+.admin-login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-box button:hover,
+.admin-login-box button:hover {
+    background: #00aaff;
+}
+
+/* ---------------------------------------------------
+   ADMIN LOGIN PAGE
+---------------------------------------------------- */
+
+.admin-login-body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.admin-login-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ---------------------------------------------------
+   CART TOTAL BOX
+---------------------------------------------------- */
+
+.total-box {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+.total-box p {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+/* ---------------------------------------------------
+   COUPON BOX
+---------------------------------------------------- */
+
+.coupon-box {
+    width: 350px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px #aaa;
+}
+
+.coupon-box input {
+    width: 68%;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.coupon-box button {
+    width: 30%;
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.coupon-box button:hover {
+    background: #00aaff;
+}
+
+/* ---------------------------------------------------
+   ADMIN SIDEBAR PANEL
+---------------------------------------------------- */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #222;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 25px;
+    color: white;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 25px;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #00aaff;
+}
+
+.logout {
+    background: #b30000 !important;
+    margin-top: 40px;
+}
+
+.admin-content {
+    margin-left: 270px;
+    padding: 30px;
+}
+
+/* ---------------------------------------------------
+   ADMIN CARDS
+---------------------------------------------------- */
+
+.admin-card {
+    background: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 6px #aaa;
+}
+
+.admin-card p {
+    margin-bottom: 6px;
+}
+
+.admin-card button {
+    padding: 7px 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.admin-card button:hover {
+    background: #00aaff;
+}
